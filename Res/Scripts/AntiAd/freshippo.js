@@ -16,8 +16,8 @@ let obj;
 try {
   obj = JSON.parse($response.body);
 } catch (e) {
-  console.info(url);
-  console.error("JSON解析错误:", e);
+  console.log(url);
+  console.log("JSON解析错误:" + e.message);
   $done({});
 }
 
