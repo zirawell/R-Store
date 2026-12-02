@@ -19,7 +19,7 @@ http-response-jq ^https?:\/\/rms\.meituan\.com\/api\/v\d\/rmsmina\/c\/queryPorta
 ^https?:\/\/meal\.2dfire\.com\/shop\/dialog\/get_dialog_info_list data-type=json data="{}" status-code=200
 
 [Script]
-wechatAppletGeneral = type=http-response,pattern=^https?:\/\/(?>webapi|miniapp)\.qmai\.cn\/web\/catering([0-9]-apiserver)?\/advertising\/ad\/advertiseInfo,requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/qmai.js
+wechatAppletGeneral = type=http-response,pattern=^https?:\/\/(?>webapi|miniapp)\.qmai\.cn\/web\/(?>catering([0-9]-apiserver)?|cmk-center)\/advertising\/ad\/advertiseInfo,requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/qmai.js
 
 [MITM]
 hostname= %APPEND% mp.weixin.qq.com, webapi.qmai.cn, miniapp.qmai.cn, rms.meituan.com, meal.2dfire.com
