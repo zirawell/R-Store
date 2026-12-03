@@ -83,11 +83,11 @@ Quantumult X 1.5.2(844) 版本以下导入由此进入
 
 | Type | Count |
 |----------|----------|
-| 全部    | 678 |
+| 全部    | 679 |
 | App    | 534 |
 | 微信小程序| 134 |
 | 支付宝小程序| 7 |
-| 网站    | 3 |
+| 网站    | 4 |
 
 ## 特别鸣谢
 [![](https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/Author/app2smile.png)](https://github.com/app2smile)

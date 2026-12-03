@@ -64,18 +64,18 @@ R-Store/Rule/QuanX
 | [I](https://github.com/zirawell/R-Store/tree/main/Rule/QuanX/Adblock/Web/I)  | [J](https://github.com/zirawell/R-Store/tree/main/Rule/QuanX/Adblock/Web/J)  | K  | L  |
 | M  | N  | O  | P  |
 | Q  | [R](https://github.com/zirawell/R-Store/tree/main/Rule/QuanX/Adblock/Web/R)  | S  | T  |
-| U  | V  | W  | X  |
+| U  | [V](https://github.com/zirawell/R-Store/tree/main/Rule/QuanX/Adblock/Web/V)  | W  | X  |
 | Y  | Z  | #  | 0-9|
 ## Count Table
 本项目收录统计情况如下:
 
 | Type | Count |
 |----------|----------|
-| All    | 678 |
+| All    | 679 |
 | App    | 534 |
 | Wechat Applet| 134 |
 | Alipay Applet| 7 |
-| Web    | 3 |
+| Web    | 4 |
 
 ## Thanks To
 [![](https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/Author/app2smile.png)](https://github.com/app2smile)

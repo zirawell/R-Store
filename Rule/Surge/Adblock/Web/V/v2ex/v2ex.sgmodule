@@ -1,0 +1,7 @@
+# > V2EX<WEB> - V2EX
+
+[Map Local]
+^https?:\/\/www\.v2ex\.com\/pro\/emitter data-type=json data="{}" status-code=200
+
+[MITM]
+hostname= %APPEND% www.v2ex.com
