@@ -2,7 +2,7 @@
 #!homepage=https://github.com/zirawell/R-Store
 #!raw-url=https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Revision/Revision.sgmodule
 #!tg-group=https://t.me/RStoreCom
-#!date=2024-10-24 10:24:00
+#!date=2026-12-05 10:24:00
 #!---------------------------------------------------------------------------------------------------------------
 
 
@@ -42,6 +42,10 @@ DOMAIN-KEYWORD, bfzycdn.com, DIRECT
 DOMAIN-KEYWORD, vip.kuaikan-cdn, DIRECT
 DOMAIN-KEYWORD, vip.ffzy-play, DIRECT
 DOMAIN-KEYWORD, vip.ffzy-online, DIRECT
+
+#------------------>E<------------------
+#ElectronicDrivingLicense
+DOMAIN-SUFFIX, td.gov.hk, DIRECT
 
 #------------------>G<------------------
 #Google
@@ -87,7 +91,6 @@ DOMAIN, itunes.apple.com, DIRECT
 #------------------>Q<------------------
 #QQ空间
 DOMAIN-KEYWORD, ctc.qzs.qzone.qq.com, DIRECT
-
 
 #------------------>S<------------------
 #Strava
