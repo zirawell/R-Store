@@ -9,38 +9,42 @@
 # anti-ad
 host-keyword, anti-ad.net, direct
 # Alibaba
-host,log.mmstat.com, direct
-host,sycm.mmstat.com, direct
+host, log.mmstat.com, direct
+host, sycm.mmstat.com, direct
 # 爱影视
-host,static.jssp.tv, direct
-host,lain.bgm.tv, direct
-host,tiao.cjkypo.com, direct
-host,ok.zuidapic.com, direct
-host,ts.thefilehosting.com, direct
-host,deo.shopeemobile.com, direct
-host,m3u8.255tv.tk, direct
-host,m3u8.mstopq.com, direct
+host, static.jssp.tv, direct
+host, lain.bgm.tv, direct
+host, tiao.cjkypo.com, direct
+host, ok.zuidapic.com, direct
+host, ts.thefilehosting.com, direct
+host, deo.shopeemobile.com, direct
+host, m3u8.255tv.tk, direct
+host, m3u8.mstopq.com, direct
 host,ain.bgm.tv, direct
-host-keyword,vip.lz-cdn, direct
-host-keyword,ax1x.com, direct
-host-keyword,o.lencr.org, direct
-host-keyword,ttcdn-tos.kkimg.cc, direct
+host-keyword, vip.lz-cdn, direct
+host-keyword, ax1x.com, direct
+host-keyword, o.lencr.org, direct
+host-keyword, ttcdn-tos.kkimg.cc, direct
 
 # ------------------> D <------------------
 # 大师兄影视
-host,sdk.alibaba.com.ailbaba.me, direct
-host,img.ffzypic.com, direct
-host,img.liangzipic.com, direct
-host,img.bfzypic.com, direct
-host,img.kuaikanzy.net, direct
-host,vip.imgffzy.com, direct
-host,vip.ffzyread.com, direct
-host,cdn.jsdelivr.net, direct
+host, sdk.alibaba.com.ailbaba.me, direct
+host, img.ffzypic.com, direct
+host, img.liangzipic.com, direct
+host, img.bfzypic.com, direct
+host, img.kuaikanzy.net, direct
+host, vip.imgffzy.com, direct
+host, vip.ffzyread.com, direct
+host, cdn.jsdelivr.net, direct
 host,image.maimn.com, direct
-host-keyword,bfzycdn.com, direct
-host-keyword,vip.kuaikan-cdn, direct
-host-keyword,vip.ffzy-play, direct
-host-keyword,vip.ffzy-online, direct
+host-keyword, bfzycdn.com, direct
+host-keyword, vip.kuaikan-cdn, direct
+host-keyword, vip.ffzy-play, direct
+host-keyword, vip.ffzy-online, direct
+
+# ------------------> E <------------------
+# Electronic Driving License
+host-suffix, td.gov.hk, direct
 
 # ------------------> G <------------------
 # Google
@@ -87,22 +91,21 @@ host, itunes.apple.com, direct
 # QQ空间
 host-keyword, ctc.qzs.qzone.qq.com, direct
 
-
 # ------------------> S <------------------
 # Strava
-host,analytics.strava.com, direct
+host, analytics.strava.com, direct
 
 # ------------------> T <------------------
 # Tencent
-host,fairplay.l.qq.com, direct
-host,livew.l.qq.com, direct
-host,vd.l.qq.com, direct
-host,vi.l.qq.com, direct
+host, fairplay.l.qq.com, direct
+host, livew.l.qq.com, direct
+host, vd.l.qq.com, direct
+host, vi.l.qq.com, direct
 
 # ------------------> U <------------------
 # Umeng
-host,msg.umeng.com, direct
-host,msg.umengcloud.com, direct
+host, msg.umeng.com, direct
+host, msg.umengcloud.com, direct
 
 # ------------------> X <------------------
 # 携程
