@@ -71,8 +71,8 @@ R-Store/Rule/QuanX
 
 | Type | Count |
 |----------|----------|
-| All    | 679 |
-| App    | 534 |
+| All    | 680 |
+| App    | 535 |
 | Wechat Applet| 134 |
 | Alipay Applet| 7 |
 | Web    | 4 |

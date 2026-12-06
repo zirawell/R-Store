@@ -1,7 +1,7 @@
 {
   "name": "App Icons",
   "description": "collected by zirawell",
-  "time": "2026-11-03",
+  "time": "2026-12-06",
   "icons": [
     {
       "name": "shihuo",
@@ -1090,6 +1090,10 @@
     {
       "name": "sqkb",
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/sqkb.png"
+    },
+    {
+      "name": "inMotion",
+      "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/inMotion.png"
     },
     {
       "name": "taptap",
