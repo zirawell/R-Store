@@ -6,7 +6,7 @@
 #!surge_version=5.14.2(Build3405,SDK18.2)
 #!homepage=https://github.com/zirawell/R-Store/tree/main/Rule/Surge/README.md
 #!icon=https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/Filter/AdBlock.png
-#!date=2026-12-06 22:02:39
+#!date=2026-12-11 08:13:40
 
 [Rule]
 IP-CIDR, 1.202.85.193/32, REJECT, no-resolve, pre-matching
@@ -190,8 +190,6 @@ DOMAIN, ak-d.tripcdn.com, REJECT, extended-matching, pre-matching
 DOMAIN, al.autohome.com.cn, REJECT, extended-matching, pre-matching
 DOMAIN, als.baidu.com, REJECT, extended-matching, pre-matching
 DOMAIN, amap-aos-info-nogw.amap.com, REJECT, extended-matching, pre-matching
-DOMAIN, amdc-sibling.alipay.com.cn, REJECT, extended-matching, pre-matching
-DOMAIN, amdc.alipay.com, REJECT, extended-matching, pre-matching
 DOMAIN, amdc.m.youku.com, REJECT, extended-matching, pre-matching
 DOMAIN, analytics-api.smzdm.com, REJECT, extended-matching, pre-matching
 DOMAIN, analytics.95516.com, REJECT, extended-matching, pre-matching
