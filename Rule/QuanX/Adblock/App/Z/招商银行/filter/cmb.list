@@ -2,3 +2,4 @@
 host, log.cmbchina.com, reject
 host, mbads.paas.cmbchina.com, reject
 host, yl.zh.cmbchina.com, reject
+host, sodefaultwordapi.paas.cmbchina.com, reject
